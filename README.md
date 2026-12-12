@@ -46,26 +46,26 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Afridh9014&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afridh9014&layout=compact&theme=tokyonight" />
 </p>
 
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/afridh-khan-pathan-365835342/">
     LinkedIn
   </a>
   |
-  <a href="YOUR_GITHUB_URL">
+  <a href="https://github.com/Afridh9014">
     GitHub
   </a>
 </p>
 
-📧 Email: YOUR_EMAIL
+📧 Email: pathanafridhkhan9014@gmail.com
 
 ---
 <p align="center">
