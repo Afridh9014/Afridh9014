@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**Afridh9014/Afridh9014** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Afridh Khan Pathan 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | MERN Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about transforming data into meaningful insights
+and building full-stack web applications.
+
+- 🎓 B.Tech in CSE (AI & ML)
+- 📊 Interested in Data Analytics and Business Intelligence
+- 💻 Learning Full-Stack Development (MERN)
+- 🌱 Improving my problem-solving and development skills
+- 🎯 Looking for opportunities to grow as a developer and analyst
+
+### 🛠️ Technical Skills
+
+**Programming:** Python, JavaScript, SQL
+
+**Data Analytics:** Excel, Power BI, Pandas, NumPy
+
+**Frontend:** HTML, CSS, React.js
+
+**Backend:** Node.js, Express.js
+
+**Database:** MySQL, SQL Server, MongoDB
+
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+### 🚀 Featured Projects
+
+- LinkedIn Job Market Analysis
+- Zomato Data Analysis
+- Apple Sales Analysis Dashboard
+- CareerScope – Job Market Intelligence Analytics
+- Portfolio Builder – MERN Stack
+
+### 📫 Connect With Me
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- GitHub: YOUR_GITHUB_URL
+- Email: YOUR_EMAIL
