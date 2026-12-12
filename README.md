@@ -1,37 +1,73 @@
-# Hi, I'm Afridh Khan Pathan 👋
 
-### Aspiring Data Analyst | Data Analytics Enthusiast
+<h1 align="center">Hi 👋, I'm Afridh Khan Pathan</h1>
 
-I'm passionate about analyzing data, discovering meaningful insights, and transforming raw data into actionable business decisions.
+<h3 align="center">Aspiring Data Analyst | Python | SQL | Power BI | Excel</h3>
+
+<p align="center">
+  Passionate about transforming raw data into meaningful insights
+  and supporting data-driven business decisions.
+</p>
+
+---
+
+### 👨‍💻 About Me
 
 - 🎓 B.Tech in CSE (AI & ML)
 - 📊 Interested in Data Analytics and Business Intelligence
-- 📈 Skilled in data analysis, visualization, and reporting
-- 🌱 Continuously learning new analytical tools and techniques
-- 🎯 Seeking opportunities to grow as a Data Analyst
+- 🔍 Passionate about Exploratory Data Analysis (EDA)
+- 📈 Interested in building interactive dashboards and reports
+- 🌱 Continuously improving my analytical and technical skills
+- 🎯 Seeking opportunities as a Data Analyst
 
 ### 🛠️ Technical Skills
 
-**Programming:** Python, SQL
+**Programming Languages**
+- Python, SQL
 
-**Data Analytics:** Excel, Power BI, Pandas, NumPy
+**Data Analytics & Visualization**
+- Microsoft Excel, Power BI, Pandas, NumPy, Matplotlib
 
-**Data Visualization:** Power BI, Excel Dashboards, Matplotlib
+**Databases**
+- MySQL, SQL Server
 
-**Database:** MySQL, SQL Server
-
-**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+**Tools**
+- Git, GitHub, VS Code, Jupyter Notebook
 
 ### 🚀 Featured Projects
 
-- LinkedIn Job Market Analysis
-- Zomato Data Analysis
-- Apple Sales Analysis Dashboard
-- CareerScope – Job Market Intelligence Analytics
-- E-commerce SQL Data Analysis
+| Project | Description | Tools |
+|---|---|---|
+| LinkedIn Job Market Analysis | Job market trends and insights | Excel |
+| Zomato Data Analysis | Restaurant and customer analysis | SQL, Excel |
+| Apple Sales Analysis | Sales performance dashboard | SQL, Power BI |
+| CareerScope | Job market intelligence analytics | SQL, Python |
+| E-commerce Data Analysis | Exploratory data analysis | SQL |
 
-### 📫 Connect With Me
+### 📊 GitHub Statistics
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- GitHub: YOUR_GITHUB_URL
-- Email: YOUR_EMAIL
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" />
+</p>
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="YOUR_LINKEDIN_URL">
+    LinkedIn
+  </a>
+  |
+  <a href="YOUR_GITHUB_URL">
+    GitHub
+  </a>
+</p>
+
+📧 Email: YOUR_EMAIL
+
+---
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
