@@ -1,28 +1,24 @@
-
 # Hi, I'm Afridh Khan Pathan 👋
 
-### Aspiring Data Analyst | MERN Stack Developer
+### Aspiring Data Analyst | Data Analytics Enthusiast
 
-I'm passionate about transforming data into meaningful insights
-and building full-stack web applications.
+I'm passionate about analyzing data, discovering meaningful insights, and transforming raw data into actionable business decisions.
 
 - 🎓 B.Tech in CSE (AI & ML)
 - 📊 Interested in Data Analytics and Business Intelligence
-- 💻 Learning Full-Stack Development (MERN)
-- 🌱 Improving my problem-solving and development skills
-- 🎯 Looking for opportunities to grow as a developer and analyst
+- 📈 Skilled in data analysis, visualization, and reporting
+- 🌱 Continuously learning new analytical tools and techniques
+- 🎯 Seeking opportunities to grow as a Data Analyst
 
 ### 🛠️ Technical Skills
 
-**Programming:** Python, JavaScript, SQL
+**Programming:** Python, SQL
 
 **Data Analytics:** Excel, Power BI, Pandas, NumPy
 
-**Frontend:** HTML, CSS, React.js
+**Data Visualization:** Power BI, Excel Dashboards, Matplotlib
 
-**Backend:** Node.js, Express.js
-
-**Database:** MySQL, SQL Server, MongoDB
+**Database:** MySQL, SQL Server
 
 **Tools:** Git, GitHub, VS Code, Jupyter Notebook
 
@@ -32,7 +28,7 @@ and building full-stack web applications.
 - Zomato Data Analysis
 - Apple Sales Analysis Dashboard
 - CareerScope – Job Market Intelligence Analytics
-- Portfolio Builder – MERN Stack
+- E-commerce SQL Data Analysis
 
 ### 📫 Connect With Me
 
