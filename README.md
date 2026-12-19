@@ -18,21 +18,27 @@
 - 📈 Interested in building interactive dashboards and reports
 - 🌱 Continuously improving my analytical and technical skills
 - 🎯 Seeking opportunities as a Data Analyst
-
 ### 🛠️ Technical Skills
 
 **Programming Languages**
-- Python, SQL
+ 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="55" height="55"/>
+
+**Query Languages**
+
+<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mysql.svg" width="55" height="55"/>
 
 **Data Analytics & Visualization**
-- Microsoft Excel, Power BI, Pandas, NumPy, Matplotlib
+
+<img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/microsoft-excel/default.svg" width="55" height="55"/> <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/powerbi.svg" width="55" height="55"/> <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/pandas.png" width="55" height="55"/> <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/numpy.png" width="55" height="55"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="55" height="55"/>
 
 **Databases**
-- MySQL, SQL Server
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="55" height="55"/> <img src="https://msicons.com/icons/server/microsoft-sql-server-2025.svg" width="55" height="55"/>
 
 **Tools**
-- Git, GitHub, VS Code, Jupyter Notebook
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="55" height="55"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="55" height="55"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="55" height="55"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="55" height="55"/>
 ### 🚀 Featured Projects
 
 | Project | Description | Tools |
